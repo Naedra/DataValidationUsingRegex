@@ -1,6 +1,6 @@
 **Student Data Validation System (Python, Regex, UnitTest)**
 
-Description:
+
 This project is a Student Data Validation System designed to ensure that student data follows strict  formatting rules before being processed.
 
 Currently the system validates the following information:
@@ -11,7 +11,8 @@ Currently the system validates the following information:
 - Zip code (Supports: xxxxx or xxxxx-xxxx)
 
 
-  #Testing
+  **Testing:**
+  
   Automated Unit Test were implemented using Python's `unittest`Framework.
 
   The test cover:
